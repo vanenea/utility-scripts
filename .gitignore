@@ -1,4 +1,5 @@
-# docker/、dockerLean/、dockerTemp/ 下只提交 .yaml/.yml/.conf/.json/.sh 文件
+# docker/ 下提交 .yaml/.yml/.conf/.json/.sh/.md 文件
+# dockerLean/、dockerTemp/ 下只提交 .yaml/.yml/.conf/.json/.sh 文件
 # 规则只作用于这三个目录，其他目录（如 script/）不受影响
 
 docker/**
@@ -8,6 +9,7 @@ docker/**
 !docker/**/*.conf
 !docker/**/*.json
 !docker/**/*.sh
+!docker/**/*.md
 
 dockerLean/**
 !dockerLean/**/
